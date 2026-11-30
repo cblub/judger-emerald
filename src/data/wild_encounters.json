@@ -110,7 +110,7 @@
               {
                 "min_level": 3,
                 "max_level": 4,
-                "species": "SPECIES_SEEDOT"
+                "species": "SPECIES_FOMANTIS"
               },
               {
                 "min_level": 3,
@@ -164,7 +164,7 @@
               {
                 "min_level": 5,
                 "max_level": 6,
-                "species": "SPECIES_BIDOOF"
+                "species": "SPECIES_YUNGOOS"
               },
               {
                 "min_level": 5,
@@ -174,17 +174,17 @@
               {
                 "min_level": 5,
                 "max_level": 6,
-                "species": "SPECIES_SMOLIV"
+                "species": "SPECIES_COTTONEE"
               },
               {
                 "min_level": 5,
                 "max_level": 6,
-                "species": "SPECIES_JOLTIK"
+                "species": "SPECIES_PETILIL"
               },
               {
                 "min_level": 5,
                 "max_level": 6,
-                "species": "SPECIES_ODDISH"
+                "species": "SPECIES_SEEDOT"
               },
               {
                 "min_level": 5,
@@ -194,22 +194,22 @@
               {
                 "min_level": 5,
                 "max_level": 6,
-                "species": "SPECIES_ODDISH"
+                "species": "SPECIES_SEEDOT"
               },
               {
                 "min_level": 5,
                 "max_level": 6,
-                "species": "SPECIES_RIOLU"
+                "species": "SPECIES_ZORUA_HISUI"
               },
               {
                 "min_level": 5,
                 "max_level": 6,
-                "species": "SPECIES_ODDISH"
+                "species": "SPECIES_SEEDOT"
               },
               {
                 "min_level": 5,
                 "max_level": 6,
-                "species": "SPECIES_RIOLU"
+                "species": "SPECIES_ZORUA_HISUI"
               }
             ]
           },
@@ -402,7 +402,7 @@
               {
                 "min_level": 6,
                 "max_level": 7,
-                "species": "SPECIES_MAREEP"
+                "species": "SPECIES_FLETCHLING"
               },
               {
                 "min_level": 6,
@@ -412,7 +412,7 @@
               {
                 "min_level": 6,
                 "max_level": 7,
-                "species": "SPECIES_WATTREL"
+                "species": "SPECIES_PIKIPEK"
               },
               {
                 "min_level": 6,
@@ -422,17 +422,12 @@
               {
                 "min_level": 6,
                 "max_level": 7,
-                "species": "SPECIES_SWABLU"
+                "species": "SPECIES_WATTREL"
               },
               {
                 "min_level": 6,
                 "max_level": 7,
-                "species": "SPECIES_PIDGEY"
-              },
-              {
-                "min_level": 6,
-                "max_level": 7,
-                "species": "SPECIES_TAILLOW"
+                "species": "SPECIES_HOOTHOOT"
               },
               {
                 "min_level": 6,
@@ -442,12 +437,17 @@
               {
                 "min_level": 6,
                 "max_level": 7,
-                "species": "SPECIES_PIKACHU"
+                "species": "SPECIES_TAILLOW"
               },
               {
                 "min_level": 6,
                 "max_level": 7,
-                "species": "SPECIES_PIKACHU"
+                "species": "SPECIES_MURKROW"
+              },
+              {
+                "min_level": 6,
+                "max_level": 7,
+                "species": "SPECIES_MURKROW"
               },
               {
                 "min_level": 6,
@@ -1481,7 +1481,7 @@
               {
                 "min_level": 6,
                 "max_level": 7,
-                "species": "SPECIES_BULBASAUR"
+                "species": "SPECIES_CHIKORITA"
               },
               {
                 "min_level": 6,
@@ -1491,22 +1491,17 @@
               {
                 "min_level": 6,
                 "max_level": 7,
-                "species": "SPECIES_PHANTUMP"
+                "species": "SPECIES_CHESPIN"
               },
               {
                 "min_level": 6,
                 "max_level": 7,
-                "species": "SPECIES_COTTONEE"
+                "species": "SPECIES_SNIVY"
               },
               {
                 "min_level": 6,
                 "max_level": 7,
-                "species": "SPECIES_ROWLET"
-              },
-              {
-                "min_level": 6,
-                "max_level": 7,
-                "species": "SPECIES_TREECKO"
+                "species": "SPECIES_CHIKORITA"
               },
               {
                 "min_level": 6,
@@ -1516,17 +1511,22 @@
               {
                 "min_level": 6,
                 "max_level": 7,
-                "species": "SPECIES_ABRA"
+                "species": "SPECIES_CHESPIN"
               },
               {
                 "min_level": 6,
                 "max_level": 7,
-                "species": "SPECIES_BULBASAUR"
+                "species": "SPECIES_SNIVY"
               },
               {
                 "min_level": 6,
                 "max_level": 7,
-                "species": "SPECIES_ABRA"
+                "species": "SPECIES_CHESPIN"
+              },
+              {
+                "min_level": 6,
+                "max_level": 7,
+                "species": "SPECIES_SNIVY"
               }
             ]
           }
@@ -34997,7 +34997,7 @@
               {
                 "min_level": 4,
                 "max_level": 5,
-                "species": "SPECIES_JOLTIK"
+                "species": "SPECIES_MAREEP"
               },
               {
                 "min_level": 4,
@@ -35007,22 +35007,22 @@
               {
                 "min_level": 4,
                 "max_level": 5,
-                "species": "SPECIES_MAREEP"
+                "species": "SPECIES_JOLTIK"
               },
               {
                 "min_level": 4,
                 "max_level": 5,
-                "species": "SPECIES_MAREEP"
+                "species": "SPECIES_JOLTIK"
               },
               {
                 "min_level": 4,
                 "max_level": 5,
-                "species": "SPECIES_WATTREL"
+                "species": "SPECIES_BLITZLE"
               },
               {
                 "min_level": 4,
                 "max_level": 5,
-                "species": "SPECIES_WATTREL"
+                "species": "SPECIES_BLITZLE"
               },
               {
                 "min_level": 4,
