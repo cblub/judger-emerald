@@ -44,29 +44,29 @@
         {
           "type": "fishing_mons",
           "encounter_rates": [
-            70,
+            50,
             30,
-            60,
             20,
+            50,
+            30,
             20,
             40,
-            40,
-            15,
-            4,
-            1
+            25,
+            25,
+            10
           ],
           "groups": {
             "old_rod": [
               0,
-              1
+              1,
+              2
             ],
             "good_rod": [
-              2,
               3,
-              4
+              4,
+              5
             ],
             "super_rod": [
-              5,
               6,
               7,
               8,
@@ -427,7 +427,7 @@
               {
                 "min_level": 6,
                 "max_level": 7,
-                "species": "SPECIES_HOOTHOOT"
+                "species": "SPECIES_COMBEE"
               },
               {
                 "min_level": 6,
@@ -1105,7 +1105,7 @@
               {
                 "min_level": 8,
                 "max_level": 9,
-                "species": "SPECIES_PHANPY"
+                "species": "SPECIES_MEOWTH_ALOLA"
               },
               {
                 "min_level": 8,
@@ -1115,22 +1115,22 @@
               {
                 "min_level": 8,
                 "max_level": 9,
-                "species": "SPECIES_MINCCINO"
+                "species": "SPECIES_BONSLY"
               },
               {
                 "min_level": 8,
                 "max_level": 9,
-                "species": "SPECIES_VENONAT"
+                "species": "SPECIES_PHANTUMP"
               },
               {
                 "min_level": 8,
                 "max_level": 9,
-                "species": "SPECIES_CUTIEFLY"
+                "species": "SPECIES_ZORUA"
               },
               {
                 "min_level": 8,
                 "max_level": 9,
-                "species": "SPECIES_CUTIEFLY"
+                "species": "SPECIES_ZORUA"
               },
               {
                 "min_level": 8,
@@ -1545,37 +1545,32 @@
               {
                 "min_level": 8,
                 "max_level": 9,
-                "species": "SPECIES_MURKROW"
+                "species": "SPECIES_TYROGUE"
               },
               {
                 "min_level": 8,
                 "max_level": 9,
-                "species": "SPECIES_SALANDIT"
+                "species": "SPECIES_ZUBAT"
               },
               {
                 "min_level": 8,
                 "max_level": 9,
-                "species": "SPECIES_SALANDIT"
+                "species": "SPECIES_ESPURR"
               },
               {
                 "min_level": 8,
                 "max_level": 9,
-                "species": "SPECIES_ZORUA"
+                "species": "SPECIES_TOGEPI"
               },
               {
                 "min_level": 8,
                 "max_level": 9,
-                "species": "SPECIES_ZORUA"
+                "species": "SPECIES_FIDOUGH"
               },
               {
                 "min_level": 8,
                 "max_level": 9,
-                "species": "SPECIES_CHINGLING"
-              },
-              {
-                "min_level": 8,
-                "max_level": 9,
-                "species": "SPECIES_CHINGLING"
+                "species": "SPECIES_PHANPY"
               },
               {
                 "min_level": 8,
@@ -1585,12 +1580,17 @@
               {
                 "min_level": 8,
                 "max_level": 9,
-                "species": "SPECIES_CHINGLING"
+                "species": "SPECIES_PHANPY"
               },
               {
                 "min_level": 8,
                 "max_level": 9,
                 "species": "SPECIES_CHINGLING"
+              },
+              {
+                "min_level": 8,
+                "max_level": 9,
+                "species": "SPECIES_PHANPY"
               },
               {
                 "min_level": 8,
@@ -7210,17 +7210,17 @@
               {
                 "min_level": 5,
                 "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
+                "species": "SPECIES_TYMPOLE"
               },
               {
                 "min_level": 5,
                 "max_level": 10,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_BUIZEL"
               },
               {
                 "min_level": 10,
                 "max_level": 30,
-                "species": "SPECIES_MAGIKARP"
+                "species": "SPECIES_PSYDUCK"
               },
               {
                 "min_level": 10,
@@ -35076,12 +35076,12 @@
               {
                 "min_level": 7,
                 "max_level": 8,
-                "species": "SPECIES_TOXEL"
+                "species": "SPECIES_KOFFING"
               },
               {
                 "min_level": 7,
                 "max_level": 8,
-                "species": "SPECIES_SALANDIT"
+                "species": "SPECIES_SKORUPI"
               },
               {
                 "min_level": 7,
@@ -35096,16 +35096,6 @@
               {
                 "min_level": 7,
                 "max_level": 8,
-                "species": "SPECIES_SKORUPI"
-              },
-              {
-                "min_level": 7,
-                "max_level": 8,
-                "species": "SPECIES_SKORUPI"
-              },
-              {
-                "min_level": 7,
-                "max_level": 8,
                 "species": "SPECIES_NIDORAN_F"
               },
               {
@@ -35116,12 +35106,22 @@
               {
                 "min_level": 7,
                 "max_level": 8,
-                "species": "SPECIES_NIDORAN_F"
+                "species": "SPECIES_GRIMER"
               },
               {
                 "min_level": 7,
                 "max_level": 8,
-                "species": "SPECIES_NIDORAN_M"
+                "species": "SPECIES_GRIMER_ALOLA"
+              },
+              {
+                "min_level": 7,
+                "max_level": 8,
+                "species": "SPECIES_GRIMER"
+              },
+              {
+                "min_level": 7,
+                "max_level": 8,
+                "species": "SPECIES_GRIMER_ALOLA"
               }
             ]
           }
